@@ -11,7 +11,7 @@
 
 ## English
 
-I’m **CTPO at Crédit Agricole Business Digital**. Since December 2026, I’ve led product, engineering, data and CRM for the Marchés spécialisés team. We build online services for small business owners, farmers, companies, nonprofits and local authorities.
+I’m **CTPO at Crédit Agricole Business Digital**. Since December 2026, I’ve led the product, engineering, data and CRM teams that build online banking services for small business owners, farmers, companies, nonprofits and local authorities.
 
 I work with business leaders to decide what to build, buy or share. One question we’re working on is where customers drop out between starting an application online and speaking to an adviser. I also help our teams evaluate AI tools for software development and data analysis.
 
@@ -30,7 +30,7 @@ The card above is a nod to my first job at Sopra Banking Software, where I worke
 
 ## Français
 
-Je suis **CTPO chez Crédit Agricole Business Digital**. Depuis décembre 2026, je dirige les équipes produit, ingénierie, data et CRM des Marchés spécialisés. Nous développons les services en ligne destinés aux professionnels, aux agriculteurs, aux entreprises, aux associations et aux collectivités.
+Je suis **CTPO chez Crédit Agricole Business Digital**. Depuis décembre 2026, je dirige les équipes produit, ingénierie, data et CRM qui développent les services bancaires en ligne pour les professionnels, les agriculteurs, les entreprises, les associations et les collectivités.
 
 Avec les métiers, je décide quelles solutions développer en interne, acheter ou partager entre équipes. Nous cherchons notamment à comprendre à quelle étape les clients interrompent leur démarche entre la demande en ligne et l’échange avec un conseiller. Je suis aussi référent IA pour le développement logiciel et l’analyse de données.
 
